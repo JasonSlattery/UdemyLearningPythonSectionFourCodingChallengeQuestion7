@@ -1,0 +1,16 @@
+#  Coding challenge question 7. 
+# Coding challenge question 7:
+# A company's revenue is 45,897,513.
+# Calculate the company's profit if the profit represents 12.7% of the revenue.
+# Display the profit using 2 decimal places.
+
+# Working the problem.
+# Result will be a float.  
+# Need to set it to two decimals.
+#
+# Solution:
+#
+a = 45_897_513 * 0.127
+print(format(a, ".2f"))
+#
+# End.
